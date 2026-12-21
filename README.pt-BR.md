@@ -1,18 +1,44 @@
 # Centro de Conhecimento SAP Joule
 
+![SAP reference](https://img.shields.io/badge/SAP_Joule_reference-16324F?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-096B66?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-365B89?style=flat-square)
+
 **Demonstração:** Catálogo de referência local; não executa o assistente SAP Joule.
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/sap-joule-knowledge-center/actions)
+[English](README.md) · [GitHub Actions](https://github.com/pedrodenadai29/sap-joule-knowledge-center/actions)
 
 ## Visão geral
 
 Base de conhecimento navegável para consulta de capacidades, prompts, exemplos de uso e orientações do SAP Joule no contexto do SAP S/4HANA Cloud Private Edition.
+
+## Exemplo ilustrativo
+
+Uma pergunta útil delimita o objeto, o período e a informação desejada. Consulte o cartão da capacidade para saber se a tarefa está prevista no ambiente de destino.
+
+| Situação | Como interpretar |
+| --- | --- |
+| “Mostre os pedidos.” | Faltam o tipo de pedido, o período e o critério de seleção. |
+| “Quais pedidos de compra do centro X têm entrega prevista nesta semana?” | Verifique no cartão os filtros suportados e o retorno esperado antes de experimentar a pergunta no SAP. |
+
+## Demonstração visual
+
+![Prévia de Centro de Conhecimento SAP Joule](https://raw.githubusercontent.com/pedrodenadai29/pedrodenadai29/f6f7206f326c75eed7453d5fefc416accbfad204/docs/previews/sap-joule.jpg)
 
 ## Como preparar uma pergunta para o Joule?
 
 1. Escolha a área funcional e filtre por categoria. Pesquise a tarefa desejada e abra o cartão cuja finalidade corresponde à necessidade.
 2. Compare os dados de entrada exigidos com os que você tem. Leia o exemplo de pergunta, o resultado esperado e as limitações antes de adaptar o texto.
 3. O resultado da consulta é uma orientação de uso. A execução e a conferência da resposta ocorrem no ambiente SAP autorizado.
+
+## Fluxo de trabalho
+
+```mermaid
+flowchart TD
+    A["Área e categoria"] --> C["Cartão"]
+    B["Busca textual"] --> C
+    C --> D["Entradas"]
+    C --> E["Exemplo"]
+    C --> F["Limitações"]
+```
 
 **Para explorar o código** · [index.html](index.html)
 
