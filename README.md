@@ -1,16 +1,38 @@
 # SAP Joule Knowledge Center
 
+![SAP reference](https://img.shields.io/badge/SAP_Joule_reference-16324F?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-096B66?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-365B89?style=flat-square)
+
 [Português (Brasil)](README.pt-BR.md) · [Automated checks](https://github.com/pedrodenadai29/sap-joule-knowledge-center/actions) · [Visual portfolio](https://github.com/pedrodenadai29/pedrodenadai29/blob/main/docs/portfolio-previews.md)
 
 ## Overview
 
 Independent, searchable reference catalog for SAP Joule capabilities, prompts and examples in the context of SAP S/4HANA Cloud Private Edition. It does not execute Joule or connect to SAP.
 
+## Worked example
+
+A useful question specifies the object, time range and expected information. Check the capability card against the target environment.
+
+| Scenario | How to read it |
+| --- | --- |
+| “Show me the orders.” | Order type, time range and selection criteria are missing. |
+| “Which purchase orders for plant X are due this week?” | Check supported filters and expected output on the card before trying the question in SAP. |
+
 ## How do I prepare a question for Joule?
 
 1. Select a business area and category. Search for the task and open the card whose purpose matches your need.
 2. Compare the required inputs with what you have. Read the example prompt, expected result and limitations before adapting the wording.
 3. The catalog provides guidance. Run the prompt and verify its response in an authorized SAP environment.
+
+## Workflow
+
+```mermaid
+flowchart TD
+    A["Area and category"] --> C["Card"]
+    B["Text search"] --> C
+    C --> D["Inputs"]
+    C --> E["Example"]
+    C --> F["Limitations"]
+```
 
 **Explore the code** · [index.html](index.html)
 
@@ -48,5 +70,3 @@ This is not an executable SAP integration and cannot modify SAP data or run tran
 ## Project documentation
 
 [Project context](PROJECT_CONTEXT.md) · [Changelog](CHANGELOG.md) · [External assets](docs/ASSETS_EXTERNOS.md) · [Security](SECURITY.md)
-
-For configuration details and limitations in Portuguese, see [README.pt-BR.md](README.pt-BR.md).
