@@ -6,6 +6,14 @@
 
 Independent, searchable reference catalog for SAP Joule capabilities, prompts and examples in the context of SAP S/4HANA Cloud Private Edition. It does not execute Joule or connect to SAP.
 
+## How do I prepare a question for Joule?
+
+1. Select a business area and category. Search for the task and open the card whose purpose matches your need.
+2. Compare the required inputs with what you have. Read the example prompt, expected result and limitations before adapting the wording.
+3. The catalog provides guidance. Run the prompt and verify its response in an authorized SAP environment.
+
+**Explore the code** · [index.html](index.html)
+
 ## Features
 
 - Text search by capability, prompt and area.
@@ -41,4 +49,4 @@ This is not an executable SAP integration and cannot modify SAP data or run tran
 
 [Project context](PROJECT_CONTEXT.md) · [Changelog](CHANGELOG.md) · [External assets](docs/ASSETS_EXTERNOS.md) · [Security](SECURITY.md)
 
-The original Portuguese documentation is preserved in [README.pt-BR.md](README.pt-BR.md), including additional configuration details and limitations.
+For configuration details and limitations in Portuguese, see [README.pt-BR.md](README.pt-BR.md).
