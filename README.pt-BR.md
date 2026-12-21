@@ -8,6 +8,14 @@
 
 Base de conhecimento navegável para consulta de capacidades, prompts, exemplos de uso e orientações do SAP Joule no contexto do SAP S/4HANA Cloud Private Edition.
 
+## Como preparar uma pergunta para o Joule?
+
+1. Escolha a área funcional e filtre por categoria. Pesquise a tarefa desejada e abra o cartão cuja finalidade corresponde à necessidade.
+2. Compare os dados de entrada exigidos com os que você tem. Leia o exemplo de pergunta, o resultado esperado e as limitações antes de adaptar o texto.
+3. O resultado da consulta é uma orientação de uso. A execução e a conferência da resposta ocorrem no ambiente SAP autorizado.
+
+**Para explorar o código** · [index.html](index.html)
+
 ## Funcionalidades
 
 - Pesquisa textual de capacidades, prompts e áreas.
